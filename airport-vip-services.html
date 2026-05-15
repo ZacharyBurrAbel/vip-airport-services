@@ -10,7 +10,7 @@
 <style>
   /* ── Reset & Base ── */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
   :root {
     --mm-red: #C8102E;
     --mm-red-dark: #a00c24;
@@ -39,9 +39,9 @@
     --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
     --shadow-md: 0 4px 12px rgba(0,0,0,0.10);
   }
-
+ 
   html { font-size: 16px; }
-
+ 
   body {
     font-family: var(--font-body);
     background: var(--mm-gray-faint);
@@ -49,7 +49,7 @@
     line-height: 1.6;
     min-height: 100vh;
   }
-
+ 
   /* ── Header ── */
   .mm-header {
     background: var(--mm-black);
@@ -90,7 +90,7 @@
   .mm-header-title span {
     color: var(--mm-red);
   }
-
+ 
   /* ── Hero ── */
   .mm-hero {
     background: var(--mm-black);
@@ -140,14 +140,14 @@
     margin: 0 auto;
     line-height: 1.6;
   }
-
+ 
   /* ── Main container ── */
   .mm-main {
     max-width: 960px;
     margin: 0 auto;
     padding: 24px 16px 48px;
   }
-
+ 
   /* ── Filter panel ── */
   .mm-filter-panel {
     background: var(--mm-white);
@@ -226,7 +226,7 @@
     min-width: 52px;
     text-align: right;
   }
-
+ 
   /* ── Results bar ── */
   .mm-results-bar {
     display: flex;
@@ -247,10 +247,10 @@
     font-size: 12px;
     color: var(--mm-gray);
   }
-
+ 
   /* ── Service cards ── */
   .mm-service-grid { display: flex; flex-direction: column; gap: 10px; }
-
+ 
   .mm-card {
     background: var(--mm-white);
     border: 1px solid var(--mm-gray-light);
@@ -262,7 +262,7 @@
   }
   .mm-card:hover { border-left-color: var(--mm-gray-light); box-shadow: var(--shadow-md); }
   .mm-card.open { border-left-color: var(--mm-red); box-shadow: var(--shadow-md); }
-
+ 
   .mm-card-header {
     padding: 16px 18px;
     cursor: pointer;
@@ -303,7 +303,7 @@
   .b-premium { background: var(--mm-red-light); color: var(--mm-red-dark); }
   .b-miles   { background: var(--mm-gold-light); color: #7a5c10; border: 1px solid #e8d49a; }
   .b-status  { background: var(--mm-green-light); color: var(--mm-green); }
-
+ 
   .mm-card-right { text-align: right; flex-shrink: 0; }
   .mm-card-price {
     font-family: var(--font-head);
@@ -330,7 +330,7 @@
   }
   .mm-toggle-hint svg { transition: transform 0.2s; }
   .mm-card.open .mm-toggle-hint svg { transform: rotate(180deg); }
-
+ 
   /* ── Inline panel ── */
   .mm-panel {
     display: none;
@@ -339,7 +339,7 @@
   }
   .mm-card.open .mm-panel { display: block; }
   .mm-panel-inner { padding: 18px 18px 20px; }
-
+ 
   .mm-detail-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -349,7 +349,7 @@
   }
   .mm-dl { color: var(--mm-gray); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1px; }
   .mm-dv { color: var(--mm-charcoal); font-size: 13px; }
-
+ 
   .mm-detail-note {
     font-size: 14px;
     color: var(--mm-gray-dark);
@@ -359,7 +359,7 @@
     border-bottom: 1px solid var(--mm-gray-light);
     margin-bottom: 18px;
   }
-
+ 
   /* ── Calculator ── */
   .mm-calc-header {
     font-family: var(--font-head);
@@ -379,7 +379,7 @@
     height: 1px;
     background: var(--mm-gray-light);
   }
-
+ 
   .mm-calc-inputs {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
@@ -412,7 +412,7 @@
     outline: none;
     border-color: var(--mm-red);
   }
-
+ 
   .mm-summary-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
@@ -442,7 +442,7 @@
   }
   .mm-sc-value.total { color: var(--mm-red); }
   .mm-sc-value.free  { color: var(--mm-green); font-size: 15px; }
-
+ 
   /* ── Booking info box ── */
   .mm-booking {
     background: var(--mm-white);
@@ -476,7 +476,7 @@
   }
   .mm-btext { color: var(--mm-charcoal); line-height: 1.45; }
   .mm-bsub  { color: var(--mm-gray); font-size: 12px; margin-top: 2px; }
-
+ 
   .mm-status-pill {
     display: flex;
     align-items: flex-start;
@@ -488,7 +488,7 @@
   .mm-status-pill.paid { background: var(--mm-blue-light); color: var(--mm-blue); border-top: 1px solid #c5d9ef; }
   .mm-status-pill.free { background: var(--mm-green-light); color: var(--mm-green); border-top: 1px solid #b8e0ca; }
   .mm-status-pill svg { flex-shrink: 0; margin-top: 1px; }
-
+ 
   /* ── Empty state ── */
   .mm-empty {
     text-align: center;
@@ -502,7 +502,7 @@
     margin-bottom: 10px;
     opacity: 0.4;
   }
-
+ 
   /* ── Footer ── */
   .mm-footer {
     background: var(--mm-black);
@@ -517,7 +517,7 @@
   }
   .mm-footer a { color: var(--mm-red); text-decoration: none; }
   .mm-footer a:hover { text-decoration: underline; }
-
+ 
   /* ── Responsive ── */
   @media (max-width: 600px) {
     .mm-detail-grid { grid-template-columns: 1fr; }
@@ -530,7 +530,7 @@
 </style>
 </head>
 <body>
-
+ 
 <!-- Header -->
 <header class="mm-header">
   <div class="mm-header-inner">
@@ -546,17 +546,17 @@
     <div class="mm-header-title">Airport <span>VIP</span> Service Finder</div>
   </div>
 </header>
-
+ 
 <!-- Hero -->
 <div class="mm-hero">
   <div class="mm-hero-eyebrow">Monkey Miles Tool</div>
   <h1>Find Your <em>VIP</em> Airport Experience</h1>
   <p>Compare airline VIP services, private terminals, and concierge options worldwide. Search by airport, price, or provider — then calculate your exact cost.</p>
 </div>
-
+ 
 <!-- Main -->
 <main class="mm-main">
-
+ 
   <!-- Filters -->
   <div class="mm-filter-panel">
     <div class="mm-filter-title">
@@ -607,18 +607,18 @@
       </div>
     </div>
   </div>
-
+ 
   <!-- Results bar -->
   <div class="mm-results-bar">
     <span class="mm-result-count" id="resultCount">Loading…</span>
     <span class="mm-hint">Click any card to expand details &amp; calculator</span>
   </div>
-
+ 
   <!-- Cards -->
   <div class="mm-service-grid" id="serviceGrid"></div>
-
+ 
 </main>
-
+ 
 <!-- Footer -->
 <footer class="mm-footer">
   <p>
@@ -627,7 +627,7 @@
     &copy;2025 MonkeyMiles by Zachary Burr Abel &bull; <a href="https://monkeymiles.boardingarea.com/privacy/" target="_blank" rel="noopener">Privacy Policy</a>
   </p>
 </footer>
-
+ 
 <script>
 const SERVICES = [
   {region:"US Airlines",provider:"Delta Air Lines",service:"VIP Select",airports:["ATL","JFK","LGA","LAX","DTW","MSP","SLC","SEA","SFO"],priceFirst:500,priceAdult:100,priceChild:100,cabinReq:"any",milesOpt:false,statusComp:false,contact:"1-855-235-9847",email:"VIPSELECT@DELTA.COM",web:"",leadTime:"6 hours minimum",cancel:"12 hours in advance",statusNote:"No status tier provides this complimentarily — open to all Delta passengers in any cabin. Delta elite status does not waive the fee.",notes:"Delta's secret VIP service — not publicly advertised. Includes Sky Club lounge access and potential Porsche tarmac transfer between gates. Available for departures, arrivals, and connections."},
@@ -649,7 +649,7 @@ const SERVICES = [
   {region:"US Third Party",provider:"CLEAR",service:"CLEAR Premium",airports:["ATL","AUS","BOS","BWI","ORD","DEN","DFW","IAH","LAS","LAX","MIA","MSP","JFK","EWR","MCO","PHX","SLC","SFO","SEA"],priceFirst:199,priceAdult:199,priceChild:0,cabinReq:"any",milesOpt:false,statusComp:true,contact:"1-855-253-2763",email:"",web:"clearme.com",leadTime:"Membership-based",cancel:"N/A",statusNote:"Delta Diamond/Platinum members get CLEAR free. Delta Gold gets 50% off. United MileagePlus members get a discount. Amex Platinum cardholders get up to a $199 statement credit for CLEAR.",notes:"Biometric scan (iris/fingerprint) replaces ID check at TSA — skip straight to the front of the security line. Best combined with TSA PreCheck. $199/yr standalone. Available at 70+ US airports."},
   {region:"US Third Party",provider:"Global Airport Concierge",service:"VIP Concierge",airports:["JFK","LAX","BNA","AUS","ORD"],priceFirst:250,priceAdult:75,priceChild:50,cabinReq:"any",milesOpt:false,statusComp:false,contact:"",email:"customerservices@globalairportconcierge.com",web:"globalairportconcierge.com",leadTime:"24 hours",cancel:"24 hours",statusNote:"No airline status includes this. Open to all passengers. JFK pricing is $360 for a group of 4.",notes:"Independent concierge operating at 300+ airports worldwide. Arrival/departure assistance, luggage handling, and customs help. Partners with United Airlines at select airports."},
   {region:"US Third Party",provider:"Air General",service:"VIP Greeter",airports:["BWI","DFW","JFK","LAX"],priceFirst:220,priceAdult:100,priceChild:50,cabinReq:"any",milesOpt:false,statusComp:false,contact:"1-800-676-3326",email:"",web:"airgeneral.com/travel",leadTime:"24 hours",cancel:"24 hours",statusNote:"No airline status includes this. Available to all passengers.",notes:"Staff includes former military personnel. Customs hall access at select airports. Operates at 50+ top US airports. $220–$440 depending on airport and service level."},
-  {region:"US Third Party",provider:"SkyVIP",service:"VIP Meet and Greet",airports:["ATL","BOS","BWI","ORD","DFW","IAH","JFK","LAX","MIA","SFO","SEA","TPA","IAD","EWR"],priceFirst:100,priceAdult:75,priceChild:50,cabinReq:"any",milesOpt:false,statusComp:false,contact:"1-855-575-9847",email:"",web:"skyvipservices.com",leadTime:"24 hours",cancel:"24 hours",statusNote:"No airline status includes this. Open to all cabin classes. The most affordable VIP greeter option on this list.",notes:"Budget-friendly full-service greeter. Expedited check-in, customs assistance, and luggage help. All cabins welcome. Great entry-level VIP option starting at $100."},
+  {region:"US Third Party",provider:"SkyVIP",service:"VIP Meet and Greet",airports:["LAX","JFK","ATL","AUS","BWI","BOS","BUF","CHS","CLT","MDW","ORD","CVG","CLE","CMH","DFW","DEN","DTW","FLL","IAH","IND","JAX","MCI","LAS","ISP","SDF","MIA","MKE","MSP","BNA","MSY","LGA","EWR","OAK","OMA","MCO","PHL","PHX","PIT","PDX","RDU","STL","SLC","SAN","SFO","SJC","SNA","SAV","SEA","BDL","TPA","TUS","DCA","IAD","PBI","HPN","LHR","ABZ","BRS","EDI","GLA","LCY","LGW","STN","MAN","CDG","EGC","LYS","MRS","NCE","ORY","LBG","MXP","FCO","BRI","BLQ","BDS","CAG","CTA","FLR","SUF","BGY","LIN","NAP","OLB","PMO","PSA","CIA","QSR","TSF","TRN","VCE","VRN","CUN","GDL","BJX","ZLO","MID","MTY","PVR","SJD","VER","AMS","SXM","MAD","BCN","GRX","IBZ","LPA","AGP","PMI","EAS","SVQ","TFS","VLC","TIA","EZE","AEP","COR","MDZ","ROS","USH","EVN","AUA","ADL","BNE","OOL","MEL","PER","SYD","SZG","VIE","MHH","NAS","BAH","BGI","BRU","BDA","SJJ","GBE","BEL","BSB","CGB","CWB","FLN","FOR","GYN","IGU","IOS","LDB","MAO","POA","BPS","REC","SDU","GIG","SSA","SLZ","GRU","CGH","EIS","SOF","DLA","YYC","YEG","YHZ","YUL","YQB","YTZ","YYZ","YVR","GCM","NDJ","SCL","PEK","PKX","TNA","CSX","CTU","TFU","DLC","CAN","HGH","NGB","SHA","PVG","URC","WNZ","XIY","XMN","YIH","ZHA","CGO","BOG","LIR","SJO","PUY","ZAD","ZAG","CUR","LCA","PFO","PRG","AAR","CPH","SDQ","GYE","UIO","HBE","CAI","SAL","TLL","ADD","BEI","NAN","HEL","KAO","RVN","PPT","BUS","TBS","BER","BRE","CGN","DUS","FRA","HAM","HAJ","MUC","STR","ATH","CHQ","HER","CFU","JMK","PAS","RHO","SKG","JTR","ZTH","GND","PTP","GUA","RTB","HKG","BUD","KEF","AMD","DEL","GOX","HYD","BOM","DPS","CGK","PDG","ORK","DUB","SNN","TLV","MBJ","FUK","KIX","NRT","HND","AMM","ALA","NBO","KWI","FRU","RIX","BEY","VNO","MFM","IPH","KUL","PEN","MLE","MLA","MRU","TIV","AGA","CMN","FEZ","RAK","OUD","TNG","PKK","AKL","CHC","DUD","NPE","NSN","NPL","PMR","ZQN","WLG","ABV","LOS","SKP","OSL","MCT","PTY","AQP","LIM","CRK","MPH","CEB","DVO","KLO","MNL","PPS","KRK","WAW","LIS","OPO","FNC","SJU","DOH","OTP","KGL","SBH","UVF","SVD","ULH","JED","MED","RUH","DSS","BEG","SEZ","SIN","LJU","MBX","CPT","DUR","JNB","MQP","GMP","ICN","CMB","GOT","ARN","BSL","GVA","ZRH","TPE","JRO","BKK","CNX","CEI","USM","HKT","TUN","ESB","AYT","BJV","DLM","IST","SAW","ADB","PLS","STT","EBB","KBP","AUH","DXB","DWC","MVD","PDP","DAD","HAN","SGN","CXR","VIL","EUN","LUN","HRE"],priceFirst:100,priceAdult:75,priceChild:50,cabinReq:"any",milesOpt:false,statusComp:false,contact:"1-855-575-9847",email:"",web:"skyvipservices.com",leadTime:"24 hours",cancel:"24 hours",statusNote:"No airline status includes this. Open to all cabin classes. The most affordable VIP greeter option on this list.",notes:"Global full-service greeter operating at 300+ airports across 100+ countries. Expedited check-in, customs assistance, and luggage help. All cabins welcome. US pricing starts at $100; international pricing varies by airport. Book via phone or WhatsApp (+1-855-575-9847)."},
   {region:"International",provider:"Heathrow VIP",service:"Heathrow VIP",airports:["LHR"],priceFirst:2500,priceAdult:0,priceChild:0,cabinReq:"any",milesOpt:false,statusComp:false,contact:"+44 20 8757 2227",email:"",web:"heathrowvip.com",leadTime:"24 hours",cancel:"24 hours",statusNote:"No airline status provides this. $2,500 covers the entire party of 1–6 people — split across a group it becomes much more reasonable.",notes:"The gold standard of airport VIP. Completely private suite separate from the public terminal. Dedicated concierge, private TSA & customs, tarmac transfer by luxury vehicle. Worth it for groups of 4–6."},
   {region:"International",provider:"Marhaba Services",service:"Marhaba (DXB)",airports:["DXB"],priceFirst:50,priceAdult:40,priceChild:25,cabinReq:"any",milesOpt:false,statusComp:true,contact:"+971 4 389 8989",email:"",web:"marhabaservices.com",leadTime:"None required",cancel:"N/A",statusNote:"Emirates Skywards Gold/Platinum members receive complimentary Marhaba meet & greet. First/Business class includes lounge. Economy passengers can purchase from $50.",notes:"Most accessible VIP service globally — starts at $50. Expedited immigration, lounge access, and full assistance through DXB. One of the world's busiest airports where this makes a real difference."},
   {region:"International",provider:"JetQuay CIP Terminal",service:"JetQuay CIP (SIN)",airports:["SIN"],priceFirst:250,priceAdult:200,priceChild:150,cabinReq:"any",milesOpt:false,statusComp:false,contact:"+65 6262 6262",email:"",web:"jetquay.com.sg",leadTime:"24 hours",cancel:"24 hours",statusNote:"No airline status provides access. Open to all cabin classes.",notes:"Private CIP (Commercially Important Persons) terminal at Singapore Changi. Dedicated check-in, luxury lounge, escort to aircraft."},
@@ -665,7 +665,7 @@ const SERVICES = [
   {region:"International",provider:"Toronto Pearson Airport",service:"VIP Escort Service (YYZ)",airports:["YYZ"],priceFirst:200,priceAdult:150,priceChild:75,cabinReq:"any",milesOpt:false,statusComp:false,contact:"Via airport or travel agent",email:"",web:"torontopearson.com",leadTime:"24 hours",cancel:"24 hours",statusNote:"Not linked to airline status. Open to all passengers.",notes:"Expedited security and lounge access at YYZ. Book directly with the airport or via a travel agent."},
   {region:"International",provider:"Shanghai Pudong Airport",service:"VIP Service (PVG)",airports:["PVG"],priceFirst:100,priceAdult:80,priceChild:40,cabinReq:"any",milesOpt:false,statusComp:false,contact:"Via airport or travel agent",email:"",web:"shairport.com",leadTime:"24 hours",cancel:"24 hours",statusNote:"Not linked to airline status. Book via travel agent.",notes:"Fast-track and concierge at Pudong International. Best arranged through a China-experienced travel agent."},
 ];
-
+ 
 // ── Icons (inline SVG snippets) ──
 const ICON = {
   phone: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14h-.08z"/></svg>`,
@@ -678,16 +678,16 @@ const ICON = {
   info:  `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`,
   chevdown: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>`,
 };
-
+ 
 const RB = {
   "US Airlines":           ["US Airline","b-usair"],
   "International Airlines":["Intl Airline","b-intlair"],
   "US Third Party":        ["3rd Party","b-3p"],
   "International":         ["Intl Airport","b-intl"],
 };
-
+ 
 let openIdx = null;
-
+ 
 function fmtPrice(s) {
   if (s.priceFirst === 0) return 'Complimentary';
   if (s.priceFirst >= 4000) return '$' + s.priceFirst.toLocaleString() + '+';
@@ -705,7 +705,7 @@ function cabinBadge(req) {
     ? '<span class="mm-badge b-premium">First / Business only</span>'
     : '<span class="mm-badge b-allcabin">All cabins</span>';
 }
-
+ 
 function calcCost(s, adults, children, legs) {
   if (s.priceFirst === 0) return { perLeg: 0, total: 0, perPerson: 0, free: true };
   const perLeg = s.priceFirst + (adults > 1 ? (adults - 1) * s.priceAdult : 0) + (children * s.priceChild);
@@ -713,7 +713,7 @@ function calcCost(s, adults, children, legs) {
   const perPerson = Math.round(total / Math.max(1, adults + children));
   return { perLeg, total, perPerson, free: false };
 }
-
+ 
 function renderPanel(idx) {
   const s = SERVICES[idx];
   const contactLine = s.contact
@@ -725,7 +725,7 @@ function renderPanel(idx) {
     ? `<div class="mm-brow"><span class="mm-bicon">${ICON.coin}</span><div><div class="mm-btext">Miles redemption available</div><div class="mm-bsub">AA: 35,000 miles (1st adult) · 10,000 (additional adult) · 5,000 (child)</div></div></div>` : '';
   const statusClass = s.statusComp ? 'free' : 'paid';
   const statusIcon  = s.statusComp ? ICON.crown : ICON.info;
-
+ 
   return `
     <div class="mm-panel" id="panel-${idx}">
       <div class="mm-panel-inner">
@@ -736,7 +736,7 @@ function renderPanel(idx) {
           <div><div class="mm-dl">Cancellation</div><div class="mm-dv">${s.cancel}</div></div>
         </div>
         <div class="mm-detail-note">${s.notes}</div>
-
+ 
         <div class="mm-calc-header">Cost calculator</div>
         <div class="mm-calc-inputs">
           <div>
@@ -765,7 +765,7 @@ function renderPanel(idx) {
       </div>
     </div>`;
 }
-
+ 
 function refreshCalc(idx) {
   const s = SERVICES[idx];
   const adults   = Math.max(1, parseInt(document.getElementById('cA-' + idx).value) || 1);
@@ -785,7 +785,7 @@ function refreshCalc(idx) {
       <div class="mm-sc"><div class="mm-sc-label">Party size</div><div class="mm-sc-value">${adults + children} traveler${adults + children > 1 ? 's' : ''}</div></div>`;
   }
 }
-
+ 
 function toggleCard(idx) {
   const wasOpen = openIdx === idx;
   openIdx = wasOpen ? null : idx;
@@ -797,7 +797,7 @@ function toggleCard(idx) {
     }, 60);
   }
 }
-
+ 
 function getFiltered() {
   const type   = document.getElementById('fType').value;
   const prov   = document.getElementById('fProvider').value;
@@ -806,7 +806,7 @@ function getFiltered() {
   const maxP   = parseInt(document.getElementById('fPrice').value);
   const cabin  = document.getElementById('fCabin').value;
   const status = document.getElementById('fStatus').value;
-
+ 
   return SERVICES.filter(s => {
     if (type   && s.region !== type) return false;
     if (prov   && s.provider !== prov) return false;
@@ -819,18 +819,18 @@ function getFiltered() {
     return true;
   });
 }
-
+ 
 function renderAll() {
   const res = getFiltered();
   document.getElementById('resultCount').textContent =
     res.length + ' service' + (res.length !== 1 ? 's' : '') + ' found';
-
+ 
   const grid = document.getElementById('serviceGrid');
   if (!res.length) {
     grid.innerHTML = '<div class="mm-empty"><span class="mm-empty-icon">✈</span>No services match your filters. Try adjusting your search.</div>';
     return;
   }
-
+ 
   grid.innerHTML = res.map(s => {
     const idx   = SERVICES.indexOf(s);
     const isOpen = openIdx === idx;
@@ -856,12 +856,12 @@ function renderAll() {
         ${isOpen ? renderPanel(idx) : ''}
       </div>`;
   }).join('');
-
+ 
   if (openIdx !== null && res.some(s => SERVICES.indexOf(s) === openIdx)) {
     refreshCalc(openIdx);
   }
 }
-
+ 
 function populateProviders() {
   const provs = [...new Set(SERVICES.map(s => s.provider))].sort();
   const sel = document.getElementById('fProvider');
@@ -871,7 +871,7 @@ function populateProviders() {
     sel.appendChild(o);
   });
 }
-
+ 
 document.getElementById('fPrice').addEventListener('input', function () {
   const v = parseInt(this.value);
   document.getElementById('fPriceVal').textContent = v >= 5000 ? 'Any' : '$' + v.toLocaleString();
@@ -880,7 +880,7 @@ document.getElementById('fPrice').addEventListener('input', function () {
 ['fType','fProvider','fCabin','fStatus'].forEach(id =>
   document.getElementById(id).addEventListener('change', renderAll));
 document.getElementById('fAirport').addEventListener('input', renderAll);
-
+ 
 populateProviders();
 renderAll();
 </script>
